@@ -48,7 +48,7 @@ v4_0_0.xsd">
 <configuration>
 <archive>
 <manifestEntries>
-<Main-Class>com.example.App</Main-Class>
+<Main-Class>com.example.Auto</Main-Class>
 </manifestEntries>
 </archive>
 </configuration>
