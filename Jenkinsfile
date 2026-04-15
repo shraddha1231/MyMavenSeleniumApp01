@@ -8,7 +8,7 @@ jdk 'JDK'
 stages {
 stage('Checkout') {
 steps {
-git branch: 'main', url: 'https://github.com/shraddha1231/GradleJenkinsGroup.git' } 
+git branch: 'main', url: 'https://github.com/shraddha1231/MyMavenSeleniumApp01.git' } 
  
 }
 stage('Build') {
