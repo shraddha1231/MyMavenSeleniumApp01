@@ -26,11 +26,7 @@ pipeline {
             }
         }
 
-        stage('Run Application') {
-            steps {
-                sh 'java -jar target/*.jar'
-            }
-        }
+       
     }
 
     post {
